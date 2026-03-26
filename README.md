@@ -22,15 +22,17 @@ Personal AI agent skills for Claude Code, tailored to my stack:
 | `performance` | Profile Node.js event loop, Python async, query optimization, K8s tuning |
 | `refactor` | Refactor NestJS modules and FastAPI routers safely |
 
-## Install
+## Sync
 
 ```bash
-# Install all skills to Claude Code (global)
-./install.sh
+# Sync new skills to Claude Code (global)
+./sync.sh
 
-# Install to a specific project (workspace)
-./install.sh --scope workspace
+# Sync to a specific project (workspace)
+./sync.sh --scope workspace
 ```
+
+> Only adds new skills — existing skills in the target are not overwritten.
 
 ## Usage
 
